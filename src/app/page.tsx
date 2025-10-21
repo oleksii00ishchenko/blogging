@@ -1,7 +1,10 @@
+import Header from "@/components/Header/Header";
+import Footer from "@/components/Footer/Footer";
 export default function Home() {
   return (
-    <div className="font-sans">
-      <h1>Hello world12323</h1>
+    <div>
+      <Header />
+      <Footer />
     </div>
   );
 }

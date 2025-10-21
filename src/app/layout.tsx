@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Image from "next/image";
+
 import "./globals.css";
+import { Button } from "@/components/ui/button";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,11 +28,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        <div>
-          <h1>BloggIng</h1>
-          <nav>
-            <p>Test</p>
-          </nav>
+        <div className={"flex justify-between items-center px-10"}>
+          <Image src={"/images/blogging.png"} alt={"Blogging Logo"} width={200} height={100} className='w-[300px]' />
+          <Button variant={"link"} size={"lg"} className={"text-2xl"}>Get started</Button>
         </div>
         <main>{children}</main>
       </body>
